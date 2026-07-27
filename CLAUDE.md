@@ -28,6 +28,10 @@ _Die wichtigsten Schritte (Happy Path)._ → `/userflow`
 ## Bewusste Entscheidungen
 _Was ihr absichtlich NICHT baut — und warum. Auch der gewählte Key Moment._
 
+## Zuletzt passiert
+
+Stand: 2026-07-27
+
 ---
 
 ## Arbeitsweise mit Claude (bitte nicht löschen)
