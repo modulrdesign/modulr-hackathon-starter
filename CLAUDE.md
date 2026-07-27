@@ -32,6 +32,8 @@ _Was ihr absichtlich NICHT baut — und warum. Auch der gewählte Key Moment._
 
 Stand: 2026-07-27
 
+- **27.07.2026:** Standard-Sektion angelegt (Vorlage: beim Kopieren fürs eigene Team-Projekt Datum und Einträge ersetzen).
+
 ---
 
 ## Arbeitsweise mit Claude (bitte nicht löschen)
